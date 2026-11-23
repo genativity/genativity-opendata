@@ -2,9 +2,16 @@
 
 What changed in the data, day by day: price moves, new offers, new cheapest platforms, leaderboard changes and new benchmark clips. Prices are per second of video on each platform's best plan; the full detail of every change is in the commit diff.
 
-**Last checked: 2026-11-22.** Prices are re-read twice a day; a day with no entry below is a day with no changes (nothing has moved since 2026-11-21).
+**Last checked: 2026-11-23.** Prices are re-read twice a day; a day with no entry below is a day with no changes.
 
 By month: [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+
+## 2026-11-23
+
+### Prices
+
+**No longer listed:**
+- MiniMax H3 on MiniMax API: 2 variants
 
 ## 2026-11-21
 
@@ -597,32 +604,3 @@ By month: [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
 ### Benchmark clips
 
 - 40 new scored clips for Vivix W1 (round v1-vivix-2026-10)
-
-## 2026-10-10
-
-### Prices
-
-- **Kie.ai is now the cheapest place to run Google Gemini Omni** at 720p ($0.063/s), ahead of OpenArt ($0.0826/s). [Compare](https://sloptv.co/radar/gemini-omni)
-- **Kie.ai is now the cheapest place to run Google Gemini Omni** at 1080p ($0.063/s), ahead of Higgsfield ($0.09/s). [Compare](https://sloptv.co/radar/gemini-omni)
-- **Kie.ai is now the cheapest place to run Grok Video** at 480p ($0.012/s), ahead of fal.ai ($0.05/s). [Compare](https://sloptv.co/radar/grok-video)
-- **Kie.ai is now the cheapest place to run Grok Video** at 720p ($0.0225/s), ahead of OpenArt ($0.066/s). [Compare](https://sloptv.co/radar/grok-video)
-- **Kie.ai is now the cheapest place to run Grok Video** at v1.5 480p ($0.012/s), ahead of Higgsfield ($0.075/s). [Compare](https://sloptv.co/radar/grok-video)
-- **Kie.ai is now the cheapest place to run Grok Video** at v1.5 720p ($0.0225/s), ahead of Runway ($0.128/s). [Compare](https://sloptv.co/radar/grok-video)
-- **Kie.ai is now the cheapest place to run MiniMax Hailuo 02** at 512p ($0.01/s), ahead of Replicate ($0.015/s). [Compare](https://sloptv.co/radar/hailuo-02)
-- **Kie.ai is now the cheapest place to run MiniMax Hailuo 02** at 768p ($0.025/s), ahead of Higgsfield ($0.03/s). [Compare](https://sloptv.co/radar/hailuo-02)
-- **Kie.ai is now the cheapest place to run MiniMax H3** at 768p ($0.04/s), ahead of fal.ai ($0.06/s). [Compare](https://sloptv.co/radar/hailuo-h3)
-- **Kie.ai is now the cheapest place to run Kling 3.0** at 720p ($0.07/s), ahead of Kling API ($0.084/s). [Compare](https://sloptv.co/radar/kling-3-0)
-- **Kie.ai is now the cheapest place to run Kling 3.0 Turbo** at pro 1080p ($0.113/s), ahead of Kling API ($0.14/s). [Compare](https://sloptv.co/radar/kling-3-0-turbo)
-- **Kie.ai is now the cheapest place to run Google Veo 3.1** at fast 4k, fast 720p, fast 1080p, lite 720p, lite 1080p, 720p and 1080p, ahead of fal.ai. [Compare](https://sloptv.co/radar/veo-3-1)
-- **Kie.ai is now the cheapest place to run Google Veo 3.1** at 4k ($0.231/s), ahead of Magnific ($0.343/s). [Compare](https://sloptv.co/radar/veo-3-1)
-
-**New offers:**
-- Google Gemini Omni on Kie.ai: 4 variants, from $0.063/s ([radar](https://sloptv.co/radar/gemini-omni))
-- Grok Video on Kie.ai: 8 variants, from $0.012/s ([radar](https://sloptv.co/radar/grok-video))
-- MiniMax Hailuo 02 on Kie.ai: 5 variants, from $0.01/s ([radar](https://sloptv.co/radar/hailuo-02))
-- MiniMax H3 on Kie.ai: 6 variants, from $0.04/s ([radar](https://sloptv.co/radar/hailuo-h3))
-- Kling 3.0 on Kie.ai: 6 variants, from $0.07/s ([radar](https://sloptv.co/radar/kling-3-0))
-- Kling 3.0 Turbo on Kie.ai: 4 variants, from $0.09/s ([radar](https://sloptv.co/radar/kling-3-0-turbo))
-- Seedance 2.0 on Kie.ai: 8 variants, from $0.019/s ([radar](https://sloptv.co/radar/seedance-2-0))
-- Seedance 2.5 on Kie.ai: 3 variants, from $0.14/s ([radar](https://sloptv.co/radar/seedance-2-5))
-- Google Veo 3.1 on Kie.ai: 24 variants, from $0.0188/s ([radar](https://sloptv.co/radar/veo-3-1))
