@@ -5,16 +5,28 @@ Every model runs the same 40 fixed prompts across 10 categories (hands, faces, l
 camera moves and more), every clip is scored, and published prices are tracked twice a day across 29 platforms and APIs.
 
 - **16 models** benchmarked, **698 scored clips**
-- **14,691 prices** for 15 models, last read 2026-11-27
+- **14,641 prices** for 15 models, last read 2026-11-28
 - Updated automatically every day. The git history of `data/prices.csv` is a day-by-day record of AI video prices:
   each commit's diff shows exactly which prices moved. All prices in a commit were read on the date in its message.
 
-## Latest changes (2026-11-23)
+## Latest changes (2026-11-28)
 
 #### Prices
 
-**No longer listed:**
-- MiniMax H3 on MiniMax API: 2 variants
+4 price changes (4 down, 0 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+
+| Model | Platform | Variant | Before | Now | Change |
+|---|---|---|---:|---:|---:|
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | ref2v, 480p | $0.0991/s | $0.0804/s | -18.9% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Higgsfield API | ref2v, 1080p | $0.786/s | $0.652/s | -17.1% |
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | ref2v, 4k | $1.067/s | $0.891/s | -16.5% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Higgsfield API | ref2v, 480p | $0.139/s | $0.118/s | -15.1% |
+
+**New offers:**
+- Grok Video on Higgsfield API: 1 variant, from $0.14/s ([radar](https://genativity.com/radar/grok-video))
+- Seedance 2.0 on Higgsfield API: 2 variants, from $0.174/s ([radar](https://genativity.com/radar/seedance-2-0))
+- Seedance 2.5 on Higgsfield API: 1 variant, from $0.265/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Wan 3.0 on Higgsfield API: 1 variant, from $0.075/s ([radar](https://genativity.com/radar/wan-3-0))
 
 [All changes, day by day](CHANGELOG.md)
 
@@ -49,7 +61,7 @@ Full table with sub-scores and per-category scores: [`data/leaderboard.csv`](dat
 |---|---:|---|
 | [`data/leaderboard.csv`](data/leaderboard.csv) | 16 | One row per model: overall score, 95% confidence interval, sub-scores and the score in each test category. |
 | [`data/scores.csv`](data/scores.csv) | 698 | One row per scored clip: model, prompt, category, round and every judge score, with a link to the clip. |
-| [`data/prices.csv`](data/prices.csv) | 14,691 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
+| [`data/prices.csv`](data/prices.csv) | 14,641 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
 
 All files are UTF-8 CSV with a header row. [`datapackage.json`](datapackage.json) describes them in the [Frictionless Data](https://frictionlessdata.io/) format.
 

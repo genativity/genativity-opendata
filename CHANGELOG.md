@@ -2,9 +2,28 @@
 
 What changed in the data, day by day: price moves, new offers, new cheapest platforms, leaderboard changes and new benchmark clips. Prices are per second of video on each platform's best plan; the full detail of every change is in the commit diff.
 
-**Last checked: 2026-11-27.** Prices are re-read twice a day; a day with no entry below is a day with no changes (nothing has moved since 2026-11-23).
+**Last checked: 2026-11-28.** Prices are re-read twice a day; a day with no entry below is a day with no changes.
 
 By month: [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+
+## 2026-11-28
+
+### Prices
+
+4 price changes (4 down, 0 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+
+| Model | Platform | Variant | Before | Now | Change |
+|---|---|---|---:|---:|---:|
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | ref2v, 480p | $0.0991/s | $0.0804/s | -18.9% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Higgsfield API | ref2v, 1080p | $0.786/s | $0.652/s | -17.1% |
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | ref2v, 4k | $1.067/s | $0.891/s | -16.5% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Higgsfield API | ref2v, 480p | $0.139/s | $0.118/s | -15.1% |
+
+**New offers:**
+- Grok Video on Higgsfield API: 1 variant, from $0.14/s ([radar](https://genativity.com/radar/grok-video))
+- Seedance 2.0 on Higgsfield API: 2 variants, from $0.174/s ([radar](https://genativity.com/radar/seedance-2-0))
+- Seedance 2.5 on Higgsfield API: 1 variant, from $0.265/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Wan 3.0 on Higgsfield API: 1 variant, from $0.075/s ([radar](https://genativity.com/radar/wan-3-0))
 
 ## 2026-11-23
 
@@ -584,23 +603,3 @@ By month: [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
 - Score corrected: Grok Video on [hands-counting-fingers](https://sloptv.co/test/hands-counting-fingers), 2.50 → 5.00
 - Score corrected: Kling 3.0 on [hands-counting-fingers](https://sloptv.co/test/hands-counting-fingers), 3.17 → 4.83
 - Score corrected: Seedance 2.0 on [hands-counting-fingers](https://sloptv.co/test/hands-counting-fingers), 3.17 → 4.67
-
-## 2026-10-12
-
-
-### Leaderboard
-
-- **New model: Vivix W1** enters at #5 with 4.82/5. [Clips and scores](https://sloptv.co/model/vivix-w1)
-- Seedance 2.5: down to #6 (4.82)
-- MiniMax H3: down to #7 (4.81)
-- OpenAI Sora 2: down to #8 (4.78)
-- Grok Video: down to #9 (4.67)
-- Google Veo 3.1: down to #10 (4.67)
-- Runway Gen-4.5: down to #11 (4.63)
-- PixVerse v5.5: down to #12 (4.58)
-- Kling 3.0: down to #13 (4.45)
-- MiniMax Hailuo 02: down to #14 (3.93)
-
-### Benchmark clips
-
-- 40 new scored clips for Vivix W1 (round v1-vivix-2026-10)
