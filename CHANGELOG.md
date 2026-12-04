@@ -2,9 +2,22 @@
 
 What changed in the data, day by day: price moves, new offers, new cheapest platforms, leaderboard changes and new benchmark clips. Prices are per second of video on each platform's best plan; the full detail of every change is in the commit diff.
 
-**Last checked: 2026-12-03.** Prices are re-read twice a day; a day with no entry below is a day with no changes (nothing has moved since 2026-11-28).
+**Last checked: 2026-12-04.** Prices are re-read twice a day; a day with no entry below is a day with no changes.
 
-By month: [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+By month: [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+
+## 2026-12-04
+
+### Prices
+
+3 price changes (0 down, 3 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+
+| Model | Platform | Variant | Before | Now | Change |
+|---|---|---|---:|---:|---:|
+| [Wan 3.0](https://genativity.com/radar/wan-3-0) | Replicate | 3 variants (480p, 720p and 1080p) | $0.035/s | $0.05/s | +42.9% |
+
+**New offers:**
+- Seedance 2.5 on Replicate: 1 variant, from $1.10/s ([radar](https://genativity.com/radar/seedance-2-5))
 
 ## 2026-11-28
 
@@ -583,23 +596,3 @@ By month: [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
 
 **No longer listed:**
 - FLUX 3 on Black Forest Labs API: 4 variants
-
-## 2026-10-13
-
-### Prices
-
-**No longer listed:**
-- Google Veo 3.1 on fal.ai: 40 variants
-
-### Leaderboard
-
-- Seedance 2.0: up to #3, 4.83 → 4.87
-- FLUX 3: down to #4 (4.83)
-- Grok Video: #9, 4.67 → 4.74
-- Kling 3.0: #13, 4.45 → 4.49
-
-### Benchmark clips
-
-- Score corrected: Grok Video on [hands-counting-fingers](https://sloptv.co/test/hands-counting-fingers), 2.50 → 5.00
-- Score corrected: Kling 3.0 on [hands-counting-fingers](https://sloptv.co/test/hands-counting-fingers), 3.17 → 4.83
-- Score corrected: Seedance 2.0 on [hands-counting-fingers](https://sloptv.co/test/hands-counting-fingers), 3.17 → 4.67
