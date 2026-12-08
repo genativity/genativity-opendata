@@ -5,18 +5,22 @@ Every model runs the same 40 fixed prompts across 10 categories (hands, faces, l
 camera moves and more), every clip is scored, and published prices are tracked twice a day across 29 platforms and APIs.
 
 - **16 models** benchmarked, **698 scored clips**
-- **14,627 prices** for 15 models, last read 2026-12-07
+- **14,629 prices** for 15 models, last read 2026-12-08
 - Updated automatically every day. The git history of `data/prices.csv` is a day-by-day record of AI video prices:
   each commit's diff shows exactly which prices moved. All prices in a commit were read on the date in its message.
 
-## Latest changes (2026-12-05)
+## Latest changes (2026-12-08)
 
 #### Prices
 
-- **Luma Dream Machine is now the cheapest place to run Seedance 2.5** at draft 480p ($0.072/s), after BytePlus ModelArk stopped listing it. [Compare](https://genativity.com/radar/seedance-2-5)
+- **Lumeta is now the cheapest place to run MiniMax H3** at 4k ($0.159/s), ahead of fal.ai ($0.16/s). [Compare](https://genativity.com/radar/hailuo-h3)
+
+**New offers:**
+- MiniMax H3 on Lumeta: 2 variants, from $0.129/s ([radar](https://genativity.com/radar/hailuo-h3))
 
 **No longer listed:**
-- Seedance 2.5 on BytePlus ModelArk: 1 variant
+- Seedance 2.0 on fal.ai: 8 variants
+- Seedance 2.5 on fal.ai: 8 variants
 
 [All changes, day by day](CHANGELOG.md)
 
@@ -51,7 +55,7 @@ Full table with sub-scores and per-category scores: [`data/leaderboard.csv`](dat
 |---|---:|---|
 | [`data/leaderboard.csv`](data/leaderboard.csv) | 16 | One row per model: overall score, 95% confidence interval, sub-scores and the score in each test category. |
 | [`data/scores.csv`](data/scores.csv) | 698 | One row per scored clip: model, prompt, category, round and every judge score, with a link to the clip. |
-| [`data/prices.csv`](data/prices.csv) | 14,627 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
+| [`data/prices.csv`](data/prices.csv) | 14,629 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
 
 All files are UTF-8 CSV with a header row. [`datapackage.json`](datapackage.json) describes them in the [Frictionless Data](https://frictionlessdata.io/) format.
 
