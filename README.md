@@ -13,23 +13,12 @@ camera moves and more), every clip is scored, and published prices are tracked t
 
 #### Prices
 
-- **Higgsfield is now the cheapest place to run Seedance 2.0** at mini 480p and mini 720p, after Kie.ai stopped listing it. [Compare](https://genativity.com/radar/seedance-2-0)
-- **Luma Dream Machine is now the cheapest place to run Seedance 2.5** at 480p and 720p, after BytePlus ModelArk raised its price. [Compare](https://genativity.com/radar/seedance-2-5)
-- **Luma Dream Machine is now the cheapest place to run Seedance 2.5** at 4k ($0.614/s), ahead of BytePlus ModelArk ($0.914/s). [Compare](https://genativity.com/radar/seedance-2-5)
-- **Hailuo AI (app) is now the cheapest place to run Google Veo 3.1** at fast 720p and fast 1080p, after Kie.ai stopped listing it. [Compare](https://genativity.com/radar/veo-3-1)
-- **fal.ai is now the cheapest place to run Google Veo 3.1** at fast 4k and 4k, after Kie.ai stopped listing it. [Compare](https://genativity.com/radar/veo-3-1)
-- **Higgsfield API is now the cheapest place to run Wan 3.0** at 480p, 720p and 1080p, ahead of Higgsfield. [Compare](https://genativity.com/radar/wan-3-0)
-
-59 price changes (51 down, 8 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+3 price changes (0 down, 3 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
 
 | Model | Platform | Variant | Before | Now | Change |
 |---|---|---|---:|---:|---:|
-| [Google Gemini Omni](https://genativity.com/radar/gemini-omni) | Kie.ai | 360p | $0.063/s | $0.02/s | -68.3% |
-| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | fal.ai | 2 variants (480p) | $0.135/s | $0.221/s | +63.9% |
-| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | fal.ai | 2 variants (720p) | $0.302/s | $0.473/s | +56.4% |
-| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | BytePlus ModelArk | 2 variants (480p and 720p) | $0.0673/s | $0.103/s | +52.9% |
-
-[Full list of changes](CHANGELOG.md)
+| [MiniMax H3](https://genativity.com/radar/hailuo-h3) | Magnific | max turbo, 768p | $0.0288/s | $0.0352/s | +22.2% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Magnific | 2 variants (480p and 1080p) | $0.144/s | $0.176/s | +22.2% |
 
 [All changes, day by day](CHANGELOG.md)
 

@@ -4507,70 +4507,70 @@ model,model_slug,platform,mode,task,resolution,audio,duration_s,plan,plan_usd_mo
 "MiniMax H3",hailuo-h3,Lumeta,std,,768p,,15.0,pro-6000,39.00,1.1700,0.07800,1,0,1,0,monthly
 "MiniMax H3",hailuo-h3,Lumeta,std,,768p,,15.0,max-30000,149.00,1.1920,0.07947,0,1,1,0,monthly
 "MiniMax H3",hailuo-h3,Lumeta,std,,768p,,15.0,pro-6000,39.00,1.5600,0.10400,1,0,1,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,pro-1500000y,66.92,0.1071,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,pro-1500000y,82.50,0.1320,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,plus-600000y,33.75,0.1350,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,pro-1500000y,90.00,0.1440,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,premium-240000y,14.50,0.1450,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,pro-1500000y,110.00,0.1760,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,plus-600000y,45.00,0.1800,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,5.0,premium-240000y,20.00,0.2000,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,pro-1500000y,66.92,0.1285,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,pro-1500000y,82.50,0.1584,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,plus-600000y,33.75,0.1620,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,pro-1500000y,90.00,0.1728,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,premium-240000y,14.50,0.1740,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,pro-1500000y,110.00,0.2112,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,plus-600000y,45.00,0.2160,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,6.0,premium-240000y,20.00,0.2400,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,pro-1500000y,66.92,0.1499,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,pro-1500000y,82.50,0.1848,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,plus-600000y,33.75,0.1890,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,pro-1500000y,90.00,0.2016,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,premium-240000y,14.50,0.2030,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,pro-1500000y,110.00,0.2464,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,plus-600000y,45.00,0.2520,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,7.0,premium-240000y,20.00,0.2800,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,pro-1500000y,66.92,0.1713,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,pro-1500000y,82.50,0.2112,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,plus-600000y,33.75,0.2160,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,pro-1500000y,90.00,0.2304,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,premium-240000y,14.50,0.2320,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,pro-1500000y,110.00,0.2816,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,plus-600000y,45.00,0.2880,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,8.0,premium-240000y,20.00,0.3200,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,pro-1500000y,66.92,0.1927,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,pro-1500000y,82.50,0.2376,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,plus-600000y,33.75,0.2430,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,pro-1500000y,90.00,0.2592,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,premium-240000y,14.50,0.2610,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,pro-1500000y,110.00,0.3168,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,plus-600000y,45.00,0.3240,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,9.0,premium-240000y,20.00,0.3600,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,pro-1500000y,66.92,0.2141,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,pro-1500000y,82.50,0.2640,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,plus-600000y,33.75,0.2700,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,pro-1500000y,90.00,0.2880,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,premium-240000y,14.50,0.2900,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,pro-1500000y,110.00,0.3520,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,plus-600000y,45.00,0.3600,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,10.0,premium-240000y,20.00,0.4000,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,pro-1500000y,66.92,0.2356,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,pro-1500000y,82.50,0.2904,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,plus-600000y,33.75,0.2970,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,pro-1500000y,90.00,0.3168,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,premium-240000y,14.50,0.3190,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,pro-1500000y,110.00,0.3872,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,plus-600000y,45.00,0.3960,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,11.0,premium-240000y,20.00,0.4400,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,pro-1500000y,66.92,0.2570,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,pro-1500000y,82.50,0.3168,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,plus-600000y,33.75,0.3240,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,pro-1500000y,90.00,0.3456,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,premium-240000y,14.50,0.3480,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,pro-1500000y,110.00,0.4224,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,plus-600000y,45.00,0.4320,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,12.0,premium-240000y,20.00,0.4800,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,pro-1500000y,66.92,0.2784,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,pro-1500000y,82.50,0.3432,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,plus-600000y,33.75,0.3510,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,pro-1500000y,90.00,0.3744,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,premium-240000y,14.50,0.3770,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,pro-1500000y,110.00,0.4576,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,plus-600000y,45.00,0.4680,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,13.0,premium-240000y,20.00,0.5200,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,pro-1500000y,66.92,0.2998,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,pro-1500000y,82.50,0.3696,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,plus-600000y,33.75,0.3780,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,pro-1500000y,90.00,0.4032,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,premium-240000y,14.50,0.4060,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,pro-1500000y,110.00,0.4928,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,plus-600000y,45.00,0.5040,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,14.0,premium-240000y,20.00,0.5600,0.04000,1,0,0,0,monthly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,pro-1500000y,66.92,0.3212,0.02141,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,pro-1500000y,82.50,0.3960,0.02640,0,0,0,0,yearly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,plus-600000y,33.75,0.4050,0.02700,0,0,0,0,yearly
-"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,pro-1500000y,90.00,0.4320,0.02880,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,premium-240000y,14.50,0.4350,0.02900,0,0,0,0,yearly
+"MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,pro-1500000y,110.00,0.5280,0.03520,0,1,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,plus-600000y,45.00,0.5400,0.03600,0,0,0,0,monthly
 "MiniMax H3",hailuo-h3,Magnific,"max turbo",,768p,,15.0,premium-240000y,20.00,0.6000,0.04000,1,0,0,0,monthly
 "MiniMax H3",hailuo-h3,"MiniMax API",std,,2k,,5.0,,,0.6500,0.13000,1,1,1,0,
@@ -14222,172 +14222,172 @@ model,model_slug,platform,mode,task,resolution,audio,duration_s,plan,plan_usd_mo
 "Seedance 2.5",seedance-2-5,Lumeta,std,,720p,,30.0,pro-6000,29.00,6.3800,0.21267,0,0,1,0,yearly
 "Seedance 2.5",seedance-2-5,Lumeta,std,,720p,,30.0,max-30000,149.00,6.5560,0.21853,0,1,1,0,monthly
 "Seedance 2.5",seedance-2-5,Lumeta,std,,720p,,30.0,pro-6000,39.00,8.5800,0.28600,1,0,1,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,pro-1500000y,66.92,0.4283,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,pro-1500000y,82.50,0.5280,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,plus-600000y,33.75,0.5400,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,pro-1500000y,90.00,0.5760,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,premium-240000y,14.50,0.5800,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,pro-1500000y,110.00,0.7040,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,plus-600000y,45.00,0.7200,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,4.0,premium-240000y,20.00,0.8000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,pro-1500000y,66.92,0.5354,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,pro-1500000y,82.50,0.6600,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,plus-600000y,33.75,0.6750,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,pro-1500000y,90.00,0.7200,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,premium-240000y,14.50,0.7250,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,pro-1500000y,110.00,0.8800,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,plus-600000y,45.00,0.9000,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,5.0,premium-240000y,20.00,1.0000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,pro-1500000y,66.92,0.6424,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,pro-1500000y,82.50,0.7920,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,plus-600000y,33.75,0.8100,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,pro-1500000y,90.00,0.8640,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,premium-240000y,14.50,0.8700,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,pro-1500000y,110.00,1.0560,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,plus-600000y,45.00,1.0800,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,6.0,premium-240000y,20.00,1.2000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,pro-1500000y,66.92,0.7495,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,pro-1500000y,82.50,0.9240,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,plus-600000y,33.75,0.9450,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,pro-1500000y,90.00,1.0080,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,premium-240000y,14.50,1.0150,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,pro-1500000y,110.00,1.2320,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,plus-600000y,45.00,1.2600,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,7.0,premium-240000y,20.00,1.4000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,pro-1500000y,66.92,0.8566,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,pro-1500000y,82.50,1.0560,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,plus-600000y,33.75,1.0800,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,pro-1500000y,90.00,1.1520,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,premium-240000y,14.50,1.1600,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,pro-1500000y,110.00,1.4080,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,plus-600000y,45.00,1.4400,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,8.0,premium-240000y,20.00,1.6000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,pro-1500000y,66.92,0.9636,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,pro-1500000y,82.50,1.1880,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,plus-600000y,33.75,1.2150,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,pro-1500000y,90.00,1.2960,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,premium-240000y,14.50,1.3050,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,pro-1500000y,110.00,1.5840,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,plus-600000y,45.00,1.6200,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,9.0,premium-240000y,20.00,1.8000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,pro-1500000y,66.92,1.0707,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,pro-1500000y,82.50,1.3200,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,plus-600000y,33.75,1.3500,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,pro-1500000y,90.00,1.4400,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,premium-240000y,14.50,1.4500,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,pro-1500000y,110.00,1.7600,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,plus-600000y,45.00,1.8000,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,10.0,premium-240000y,20.00,2.0000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,pro-1500000y,66.92,1.1778,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,pro-1500000y,82.50,1.4520,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,plus-600000y,33.75,1.4850,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,pro-1500000y,90.00,1.5840,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,premium-240000y,14.50,1.5950,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,pro-1500000y,110.00,1.9360,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,plus-600000y,45.00,1.9800,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,11.0,premium-240000y,20.00,2.2000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,pro-1500000y,66.92,1.2849,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,pro-1500000y,82.50,1.5840,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,plus-600000y,33.75,1.6200,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,pro-1500000y,90.00,1.7280,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,premium-240000y,14.50,1.7400,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,pro-1500000y,110.00,2.1120,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,plus-600000y,45.00,2.1600,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,12.0,premium-240000y,20.00,2.4000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,pro-1500000y,66.92,1.3919,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,pro-1500000y,82.50,1.7160,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,plus-600000y,33.75,1.7550,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,pro-1500000y,90.00,1.8720,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,premium-240000y,14.50,1.8850,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,pro-1500000y,110.00,2.2880,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,plus-600000y,45.00,2.3400,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,13.0,premium-240000y,20.00,2.6000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,pro-1500000y,66.92,1.4990,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,pro-1500000y,82.50,1.8480,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,plus-600000y,33.75,1.8900,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,pro-1500000y,90.00,2.0160,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,premium-240000y,14.50,2.0300,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,pro-1500000y,110.00,2.4640,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,plus-600000y,45.00,2.5200,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,14.0,premium-240000y,20.00,2.8000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,pro-1500000y,66.92,1.6061,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,pro-1500000y,82.50,1.9800,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,plus-600000y,33.75,2.0250,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,pro-1500000y,90.00,2.1600,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,premium-240000y,14.50,2.1750,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,pro-1500000y,110.00,2.6400,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,plus-600000y,45.00,2.7000,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,15.0,premium-240000y,20.00,3.0000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,pro-1500000y,66.92,2.1414,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,pro-1500000y,82.50,2.6400,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,plus-600000y,33.75,2.7000,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,pro-1500000y,90.00,2.8800,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,premium-240000y,14.50,2.9000,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,pro-1500000y,110.00,3.5200,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,plus-600000y,45.00,3.6000,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,20.0,premium-240000y,20.00,4.0000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,pro-1500000y,66.92,3.2122,0.10707,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,pro-1500000y,82.50,3.9600,0.13200,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,plus-600000y,33.75,4.0500,0.13500,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,pro-1500000y,90.00,4.3200,0.14400,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,premium-240000y,14.50,4.3500,0.14500,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,pro-1500000y,110.00,5.2800,0.17600,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,plus-600000y,45.00,5.4000,0.18000,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,draft,,480p,,30.0,premium-240000y,20.00,6.0000,0.20000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,pro-1500000y,66.92,1.6917,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,pro-1500000y,82.50,2.0856,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,plus-600000y,33.75,2.1330,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,pro-1500000y,90.00,2.2752,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,premium-240000y,14.50,2.2910,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,pro-1500000y,110.00,2.7808,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,plus-600000y,45.00,2.8440,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,4.0,premium-240000y,20.00,3.1600,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,pro-1500000y,66.92,2.1147,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,pro-1500000y,82.50,2.6070,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,plus-600000y,33.75,2.6663,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,pro-1500000y,90.00,2.8440,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,premium-240000y,14.50,2.8638,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,pro-1500000y,110.00,3.4760,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,plus-600000y,45.00,3.5550,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,5.0,premium-240000y,20.00,3.9500,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,pro-1500000y,66.92,2.5376,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,pro-1500000y,82.50,3.1284,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,plus-600000y,33.75,3.1995,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,pro-1500000y,90.00,3.4128,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,premium-240000y,14.50,3.4365,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,pro-1500000y,110.00,4.1712,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,plus-600000y,45.00,4.2660,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,6.0,premium-240000y,20.00,4.7400,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,pro-1500000y,66.92,2.9605,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,pro-1500000y,82.50,3.6498,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,plus-600000y,33.75,3.7328,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,pro-1500000y,90.00,3.9816,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,premium-240000y,14.50,4.0093,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,pro-1500000y,110.00,4.8664,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,plus-600000y,45.00,4.9770,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,7.0,premium-240000y,20.00,5.5300,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,pro-1500000y,66.92,3.3835,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,pro-1500000y,82.50,4.1712,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,plus-600000y,33.75,4.2660,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,pro-1500000y,90.00,4.5504,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,premium-240000y,14.50,4.5820,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,pro-1500000y,110.00,5.5616,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,plus-600000y,45.00,5.6880,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,8.0,premium-240000y,20.00,6.3200,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,pro-1500000y,66.92,3.8064,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,pro-1500000y,82.50,4.6926,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,plus-600000y,33.75,4.7993,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,pro-1500000y,90.00,5.1192,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,premium-240000y,14.50,5.1548,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,pro-1500000y,110.00,6.2568,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,plus-600000y,45.00,6.3990,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,9.0,premium-240000y,20.00,7.1100,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,pro-1500000y,66.92,4.2293,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,pro-1500000y,82.50,5.2140,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,plus-600000y,33.75,5.3325,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,pro-1500000y,90.00,5.6880,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,premium-240000y,14.50,5.7275,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,pro-1500000y,110.00,6.9520,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,plus-600000y,45.00,7.1100,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,10.0,premium-240000y,20.00,7.9000,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,pro-1500000y,66.92,4.6523,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,pro-1500000y,82.50,5.7354,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,plus-600000y,33.75,5.8658,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,pro-1500000y,90.00,6.2568,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,premium-240000y,14.50,6.3002,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,pro-1500000y,110.00,7.6472,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,plus-600000y,45.00,7.8210,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,11.0,premium-240000y,20.00,8.6900,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,pro-1500000y,66.92,5.0752,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,pro-1500000y,82.50,6.2568,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,plus-600000y,33.75,6.3990,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,pro-1500000y,90.00,6.8256,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,premium-240000y,14.50,6.8730,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,pro-1500000y,110.00,8.3424,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,plus-600000y,45.00,8.5320,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,12.0,premium-240000y,20.00,9.4800,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,pro-1500000y,66.92,5.4981,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,pro-1500000y,82.50,6.7782,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,plus-600000y,33.75,6.9323,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,pro-1500000y,90.00,7.3944,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,premium-240000y,14.50,7.4457,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,pro-1500000y,110.00,9.0376,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,plus-600000y,45.00,9.2430,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,13.0,premium-240000y,20.00,10.2700,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,pro-1500000y,66.92,5.9211,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,pro-1500000y,82.50,7.2996,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,plus-600000y,33.75,7.4655,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,pro-1500000y,90.00,7.9632,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,premium-240000y,14.50,8.0185,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,pro-1500000y,110.00,9.7328,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,plus-600000y,45.00,9.9540,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,14.0,premium-240000y,20.00,11.0600,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,pro-1500000y,66.92,6.3440,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,pro-1500000y,82.50,7.8210,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,plus-600000y,33.75,7.9988,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,pro-1500000y,90.00,8.5320,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,premium-240000y,14.50,8.5912,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,pro-1500000y,110.00,10.4280,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,plus-600000y,45.00,10.6650,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,15.0,premium-240000y,20.00,11.8500,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,pro-1500000y,66.92,8.4587,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,pro-1500000y,82.50,10.4280,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,plus-600000y,33.75,10.6650,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,pro-1500000y,90.00,11.3760,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,premium-240000y,14.50,11.4550,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,pro-1500000y,110.00,13.9040,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,plus-600000y,45.00,14.2200,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,20.0,premium-240000y,20.00,15.8000,0.79000,1,0,0,0,monthly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,pro-1500000y,66.92,12.6880,0.42293,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,pro-1500000y,82.50,15.6420,0.52140,0,0,0,0,yearly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,plus-600000y,33.75,15.9975,0.53325,0,0,0,0,yearly
-"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,pro-1500000y,90.00,17.0640,0.56880,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,premium-240000y,14.50,17.1825,0.57275,0,0,0,0,yearly
+"Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,pro-1500000y,110.00,20.8560,0.69520,0,1,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,plus-600000y,45.00,21.3300,0.71100,0,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,Magnific,std,,1080p,,30.0,premium-240000y,20.00,23.7000,0.79000,1,0,0,0,monthly
 "Seedance 2.5",seedance-2-5,OpenArt,std,,720p,,5.0,wonder-106000,175.00,1.0731,0.21462,0,0,1,0,yearly
