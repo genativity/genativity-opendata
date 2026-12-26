@@ -2,9 +2,85 @@
 
 What changed in the data, day by day: price moves, new offers, new cheapest platforms, leaderboard changes and new benchmark clips. Prices are per second of video on each platform's best plan; the full detail of every change is in the commit diff.
 
-**Last checked: 2026-12-08.** Prices are re-read twice a day; a day with no entry below is a day with no changes.
+**Last checked: 2026-12-26.** Prices are re-read twice a day; a day with no entry below is a day with no changes.
 
 By month: [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+
+## 2026-12-26
+
+### Prices
+
+- **Higgsfield is now the cheapest place to run Seedance 2.0** at mini 480p and mini 720p, after Kie.ai stopped listing it. [Compare](https://genativity.com/radar/seedance-2-0)
+- **Luma Dream Machine is now the cheapest place to run Seedance 2.5** at 480p and 720p, after BytePlus ModelArk raised its price. [Compare](https://genativity.com/radar/seedance-2-5)
+- **Luma Dream Machine is now the cheapest place to run Seedance 2.5** at 4k ($0.614/s), ahead of BytePlus ModelArk ($0.914/s). [Compare](https://genativity.com/radar/seedance-2-5)
+- **Hailuo AI (app) is now the cheapest place to run Google Veo 3.1** at fast 720p and fast 1080p, after Kie.ai stopped listing it. [Compare](https://genativity.com/radar/veo-3-1)
+- **fal.ai is now the cheapest place to run Google Veo 3.1** at fast 4k and 4k, after Kie.ai stopped listing it. [Compare](https://genativity.com/radar/veo-3-1)
+- **Higgsfield API is now the cheapest place to run Wan 3.0** at 480p, 720p and 1080p, ahead of Higgsfield. [Compare](https://genativity.com/radar/wan-3-0)
+
+59 price changes (51 down, 8 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+
+| Model | Platform | Variant | Before | Now | Change |
+|---|---|---|---:|---:|---:|
+| [Google Gemini Omni](https://genativity.com/radar/gemini-omni) | Kie.ai | 360p | $0.063/s | $0.02/s | -68.3% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | fal.ai | 2 variants (480p) | $0.135/s | $0.221/s | +63.9% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | fal.ai | 2 variants (720p) | $0.302/s | $0.473/s | +56.4% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | BytePlus ModelArk | 2 variants (480p and 720p) | $0.0673/s | $0.103/s | +52.9% |
+| [Grok Video](https://genativity.com/radar/grok-video) | Higgsfield API | 3 variants (480p, 720p and 1080p) | $0.08/s | $0.056/s | -30.0% (promo) |
+| [Wan 3.0](https://genativity.com/radar/wan-3-0) | Higgsfield API | 6 variants (720p and 1080p) | $0.075/s | $0.0525/s | -30.0% (promo) |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Higgsfield API | 9 variants (480p, 720p and 1080p) | $0.118/s | $0.0824/s | -30.0% (promo) |
+| [Kling 3.0](https://genativity.com/radar/kling-3-0) | Higgsfield API | 4 variants (i2v, t2v, 4k, i2v and 4k, t2v) | $0.0714/s | $0.05/s | -30.0% (promo) |
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | 12 variants (4k, 480p, 720p and 1080p) | $0.0804/s | $0.0563/s | -30.0% (promo) |
+| [Kling 3.0](https://genativity.com/radar/kling-3-0) | Higgsfield API | 2 variants (pro, i2v and pro, t2v) | $0.0962/s | $0.0674/s | -29.9% (promo) |
+| [Kling 3.0 Turbo](https://genativity.com/radar/kling-3-0-turbo) | Higgsfield API | 4 variants (720p and 1080p) | $0.0839/s | $0.0588/s | -29.9% (promo) |
+| [Wan 3.0](https://genativity.com/radar/wan-3-0) | Higgsfield API | 3 variants (480p) | $0.0375/s | $0.0263/s | -29.9% (promo) |
+| [Google Gemini Omni](https://genativity.com/radar/gemini-omni) | Kie.ai | 720p | $0.063/s | $0.045/s | -28.6% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Magnific | 2 variants (480p and 1080p) | $0.20/s | $0.144/s | -28.0% |
+| [MiniMax H3](https://genativity.com/radar/hailuo-h3) | Magnific | max turbo, 768p | $0.04/s | $0.0288/s | -28.0% |
+| [MiniMax H3](https://genativity.com/radar/hailuo-h3) | Krea | max turbo, 480p | $0.0306/s | $0.023/s | -24.9% |
+| [Google Gemini Omni](https://genativity.com/radar/gemini-omni) | Kie.ai | 1080p | $0.063/s | $0.05/s | -20.6% |
+| [MiniMax H3](https://genativity.com/radar/hailuo-h3) | Krea | max, 480p | $0.0429/s | $0.0458/s | +6.9% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Pika | 720p | $0.271/s | $0.258/s | -4.9% |
+| [Google Gemini Omni](https://genativity.com/radar/gemini-omni) | Kie.ai | 4k | $0.105/s | $0.11/s | +4.8% |
+
+**New offers:**
+- Grok Video on Runway: 3 variants, from $0.10/s ([radar](https://genativity.com/radar/grok-video))
+- Grok Video on Runway API: 3 variants, from $0.10/s ([radar](https://genativity.com/radar/grok-video))
+- MiniMax H3 on fal.ai: 2 variants, from $0.05/s ([radar](https://genativity.com/radar/hailuo-h3))
+- MiniMax H3 on Runway: 4 variants, from $0.05/s ([radar](https://genativity.com/radar/hailuo-h3))
+- MiniMax H3 on Runway API: 4 variants, from $0.05/s ([radar](https://genativity.com/radar/hailuo-h3))
+- Luma Dream Machine on fal.ai: 1 variant, from $0.03/s ([radar](https://genativity.com/radar/luma-dream-machine))
+- Runway Gen-4.5 on Runway: 1 variant, from $0.12/s ([radar](https://genativity.com/radar/runway-gen-4))
+- Runway Gen-4.5 on Runway API: 1 variant, from $0.12/s ([radar](https://genativity.com/radar/runway-gen-4))
+- Seedance 2.0 on Runway: 8 variants, from $0.07/s ([radar](https://genativity.com/radar/seedance-2-0))
+- Seedance 2.0 on Runway API: 8 variants, from $0.07/s ([radar](https://genativity.com/radar/seedance-2-0))
+- Seedance 2.5 on BytePlus ModelArk: 1 variant, from $0.103/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Seedance 2.5 on fal.ai: 4 variants, from $1.164/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Seedance 2.5 on Higgsfield API: 3 variants, from $0.774/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Seedance 2.5 on Luma Dream Machine: 1 variant, from $0.614/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Seedance 2.5 on Pika: 2 variants, from $0.116/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Seedance 2.5 on Runway: 4 variants, from $0.20/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Seedance 2.5 on Runway API: 5 variants, from $0.20/s ([radar](https://genativity.com/radar/seedance-2-5))
+- Google Veo 3.1 on fal.ai: 1 variant, from $0.15/s ([radar](https://genativity.com/radar/veo-3-1))
+- Wan 3.0 on Runway: 3 variants, from $0.05/s ([radar](https://genativity.com/radar/wan-3-0))
+- Wan 3.0 on Runway API: 3 variants, from $0.05/s ([radar](https://genativity.com/radar/wan-3-0))
+
+**No longer listed:**
+- Google Gemini Omni on Magnific: 1 variant
+- Kling 3.0 on Magnific: 1 variant
+- Kling 3.0 on Pika: 1 variant
+- Luma Dream Machine on fal.ai: 3 variants
+- Luma Dream Machine on Krea: 1 variant
+- PixVerse v5.5 on fal.ai: 8 variants
+- Seedance 2.0 on Kie.ai: 8 variants
+- Seedance 2.0 on Magnific: 2 variants
+- Seedance 2.5 on fal.ai: 2 variants
+- Seedance 2.5 on Kie.ai: 5 variants
+- Seedance 2.5 on Magnific: 1 variant
+- Google Veo 3.1 on fal.ai: 2 variants
+- Google Veo 3.1 on Google Flow (Google AI plans): 2 variants
+- Google Veo 3.1 on Kie.ai: 15 variants
+- Google Veo 3.1 on Magnific: 1 variant
+- Google Veo 3.1 on Pika: 1 variant
 
 ## 2026-12-08
 
@@ -572,9 +648,3 @@ By month: [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · 
 **No longer listed:**
 - Seedance 2.0 on fal.ai: 12 variants
 - Seedance 2.5 on fal.ai: 9 variants
-
-## 2026-10-16
-
-### Prices
-
-- **Method change:** each subscription platform is now compared at its lowest price on a **monthly** plan. Until today `is_best_plan` could be a yearly plan; yearly prices stay in the file, marked by the new `billing` column, but are no longer compared. Prices that look higher today on Higgsfield, Runway, Magnific, OpenArt and Lumeta come from this change, not from the platforms.

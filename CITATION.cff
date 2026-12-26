@@ -6,7 +6,7 @@ authors:
   - name: "Genativity"
     website: "https://genativity.com"
 url: "https://genativity.com/data"
-repository-code: "https://github.com/sloptv/sloptv-opendata"
+repository-code: "https://github.com/genativity/genativity-opendata"
 license: CC-BY-4.0
 keywords:
   - ai-video
