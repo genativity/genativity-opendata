@@ -5,7 +5,7 @@ Every model runs the same 40 fixed prompts across 10 categories (hands, faces, l
 camera moves and more), every clip is scored, and published prices are tracked twice a day across 29 platforms and APIs.
 
 - **16 models** benchmarked, **698 scored clips**
-- **16,885 prices** for 14 models, last read 2026-12-26
+- **16,885 prices** for 14 models, last read 2026-12-27
 - Updated automatically every day. The git history of `data/prices.csv` is a day-by-day record of AI video prices:
   each commit's diff shows exactly which prices moved. All prices in a commit were read on the date in its message.
 
@@ -135,7 +135,7 @@ compared at its lowest price on a monthly plan (`is_best_plan`); yearly plans ar
 held for a manual check before they are published. Platforms tracked: Black Forest Labs API, BytePlus ModelArk, Dreamina, fal.ai, Google Flow (Google AI plans), Google Gemini API, Grok Imagine (X Subscription), Hailuo AI (app), Higgsfield, Higgsfield API, ImagineArt, Kie.ai, Kling AI (app), Kling API, Krea, Leonardo.Ai, LTX Studio, Luma API, Luma Dream Machine, Lumeta, Magnific, MiniMax API, OpenArt, Pika, PixVerse, Replicate, Runway, Runway API, xAI API.
 How the radar works: [genativity.com/radar](https://genativity.com/radar).
 
-Found an error? Open an issue or write to press@sloptv.co.
+Found an error? Open an issue or write to press@genativity.com.
 
 ## License and attribution
 
