@@ -2,9 +2,31 @@
 
 What changed in the data, day by day: price moves, new offers, new cheapest platforms, leaderboard changes and new benchmark clips. Prices are per second of video on each platform's best plan; the full detail of every change is in the commit diff.
 
-**Last checked: 2026-12-28.** Prices are re-read twice a day; a day with no entry below is a day with no changes (nothing has moved since 2026-12-26).
+**Last checked: 2026-12-29.** Prices are re-read twice a day; a day with no entry below is a day with no changes.
 
 By month: [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+
+## 2026-12-29
+
+### Prices
+
+- **Lumeta is now the cheapest place to run Seedance 2.5** at 720p ($0.147/s), ahead of Luma Dream Machine ($0.156/s). [Compare](https://genativity.com/radar/seedance-2-5)
+
+2 price changes (2 down, 0 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+
+| Model | Platform | Variant | Before | Now | Change |
+|---|---|---|---:|---:|---:|
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Lumeta | 720p | $0.219/s | $0.147/s | -33.0% |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Lumeta | 480p | $0.102/s | $0.0733/s | -28.0% |
+
+**New offers:**
+- PixVerse v5.5 on fal.ai: 16 variants, from $0.04/s ([radar](https://genativity.com/radar/pixverse-v5-5))
+- Google Veo 3.1 on fal.ai: 6 variants, from $0.10/s ([radar](https://genativity.com/radar/veo-3-1))
+
+**No longer listed:**
+- MiniMax H3 on fal.ai: 2 variants
+- Luma Dream Machine on fal.ai: 4 variants
+- Google Veo 3.1 on fal.ai: 1 variant
 
 ## 2026-12-26
 
@@ -563,23 +585,3 @@ By month: [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · 
 - Score corrected: MiniMax Hailuo 02 on [hands-chopping-vegetables](https://sloptv.co/test/hands-chopping-vegetables), 3.83 → 3.50
 - Score corrected: MiniMax Hailuo 02 on [hands-counting-fingers](https://sloptv.co/test/hands-counting-fingers), 5.00 → 4.17
 - And 20 more score corrections
-
-## 2026-10-17
-
-### Prices
-
-13 price changes (13 down, 0 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
-
-| Model | Platform | Variant | Before | Now | Change |
-|---|---|---|---:|---:|---:|
-| [Seedance 2.0](https://sloptv.co/radar/seedance-2-0) | fal.ai | 2 variants (480p) | $0.173/s | $0.135/s | -22.3% |
-| [Seedance 2.0](https://sloptv.co/radar/seedance-2-0) | fal.ai | 2 variants (720p) | $0.37/s | $0.303/s | -18.0% |
-| [Seedance 2.5](https://sloptv.co/radar/seedance-2-5) | fal.ai | 6 variants (480p and 720p) | $0.265/s | $0.221/s | -16.7% |
-| [Seedance 2.5](https://sloptv.co/radar/seedance-2-5) | fal.ai | 3 variants (1080p) | $1.396/s | $1.164/s | -16.6% |
-
-**New offers:**
-- Seedance 2.0 on fal.ai: 4 variants, from $0.682/s ([radar](https://sloptv.co/radar/seedance-2-0))
-
-**No longer listed:**
-- Seedance 2.0 on fal.ai: 12 variants
-- Seedance 2.5 on fal.ai: 9 variants
