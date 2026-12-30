@@ -5,31 +5,16 @@ Every model runs the same 40 fixed prompts across 10 categories (hands, faces, l
 camera moves and more), every clip is scored, and published prices are tracked twice a day across 29 platforms and APIs.
 
 - **16 models** benchmarked, **698 scored clips**
-- **16,824 prices** for 15 models, last read 2026-12-29
+- **16,775 prices** for 15 models, last read 2026-12-30
 - Updated automatically every day. The git history of `data/prices.csv` is a day-by-day record of AI video prices:
   each commit's diff shows exactly which prices moved. All prices in a commit were read on the date in its message.
 
-## Latest changes (2026-12-29)
+## Latest changes (2026-12-30)
 
 #### Prices
 
-- **Lumeta is now the cheapest place to run Seedance 2.5** at 720p ($0.147/s), ahead of Luma Dream Machine ($0.156/s). [Compare](https://genativity.com/radar/seedance-2-5)
-
-2 price changes (2 down, 0 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
-
-| Model | Platform | Variant | Before | Now | Change |
-|---|---|---|---:|---:|---:|
-| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Lumeta | 720p | $0.219/s | $0.147/s | -33.0% |
-| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Lumeta | 480p | $0.102/s | $0.0733/s | -28.0% |
-
-**New offers:**
-- PixVerse v5.5 on fal.ai: 16 variants, from $0.04/s ([radar](https://genativity.com/radar/pixverse-v5-5))
-- Google Veo 3.1 on fal.ai: 6 variants, from $0.10/s ([radar](https://genativity.com/radar/veo-3-1))
-
 **No longer listed:**
-- MiniMax H3 on fal.ai: 2 variants
-- Luma Dream Machine on fal.ai: 4 variants
-- Google Veo 3.1 on fal.ai: 1 variant
+- Grok Video on fal.ai: 4 variants
 
 [All changes, day by day](CHANGELOG.md)
 
@@ -64,7 +49,7 @@ Full table with sub-scores and per-category scores: [`data/leaderboard.csv`](dat
 |---|---:|---|
 | [`data/leaderboard.csv`](data/leaderboard.csv) | 16 | One row per model: overall score, 95% confidence interval, sub-scores and the score in each test category. |
 | [`data/scores.csv`](data/scores.csv) | 698 | One row per scored clip: model, prompt, category, round and every judge score, with a link to the clip. |
-| [`data/prices.csv`](data/prices.csv) | 16,824 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
+| [`data/prices.csv`](data/prices.csv) | 16,775 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
 
 All files are UTF-8 CSV with a header row. [`datapackage.json`](datapackage.json) describes them in the [Frictionless Data](https://frictionlessdata.io/) format.
 
