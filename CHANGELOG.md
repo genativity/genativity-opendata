@@ -2,9 +2,32 @@
 
 What changed in the data, day by day: price moves, new offers, new cheapest platforms, leaderboard changes and new benchmark clips. Prices are per second of video on each platform's best plan; the full detail of every change is in the commit diff.
 
-**Last checked: 2026-12-31.** Prices are re-read twice a day; a day with no entry below is a day with no changes (nothing has moved since 2026-12-30).
+**Last checked: 2027-01-01.** Prices are re-read twice a day; a day with no entry below is a day with no changes.
 
-By month: [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+By month: [2027-01](changelog/2027-01.md) · [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · [2026-10](changelog/2026-10.md)
+
+## 2027-01-01
+
+### Prices
+
+- **Higgsfield is now the cheapest place to run Wan 3.0** at 480p, 720p and 1080p, after Higgsfield API raised its price. [Compare](https://genativity.com/radar/wan-3-0)
+
+46 price changes (0 down, 46 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+
+| Model | Platform | Variant | Before | Now | Change |
+|---|---|---|---:|---:|---:|
+| [Grok Video](https://genativity.com/radar/grok-video) | Higgsfield API | 3 variants (480p, 720p and 1080p) | $0.056/s | $0.08/s | +42.9% (promo ended) |
+| [Wan 3.0](https://genativity.com/radar/wan-3-0) | Higgsfield API | 6 variants (720p and 1080p) | $0.0525/s | $0.075/s | +42.9% (promo ended) |
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | 3 variants (4k) | $0.624/s | $0.891/s | +42.9% (promo ended) |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Higgsfield API | 12 variants (4k, 480p, 720p and 1080p) | $0.0824/s | $0.118/s | +42.8% (promo ended) |
+| [Kling 3.0](https://genativity.com/radar/kling-3-0) | Higgsfield API | 4 variants (i2v, t2v, 4k, i2v and 4k, t2v) | $0.05/s | $0.0714/s | +42.8% (promo ended) |
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | 9 variants (480p, 720p and 1080p) | $0.0563/s | $0.0804/s | +42.8% (promo ended) |
+| [Kling 3.0](https://genativity.com/radar/kling-3-0) | Higgsfield API | 2 variants (pro, i2v and pro, t2v) | $0.0674/s | $0.0962/s | +42.7% (promo ended) |
+| [Kling 3.0 Turbo](https://genativity.com/radar/kling-3-0-turbo) | Higgsfield API | 4 variants (720p and 1080p) | $0.0588/s | $0.0839/s | +42.7% (promo ended) |
+| [Wan 3.0](https://genativity.com/radar/wan-3-0) | Higgsfield API | 3 variants (480p) | $0.0263/s | $0.0375/s | +42.6% (promo ended) |
+
+**New offers:**
+- Grok Video on fal.ai: 4 variants, from $0.05/s ([radar](https://genativity.com/radar/grok-video))
 
 ## 2026-12-30
 
@@ -531,24 +554,3 @@ By month: [2026-12](changelog/2026-12.md) · [2026-11](changelog/2026-11.md) · 
 - 4 new scored clips for Google Veo 3.1 (round anim1-2026-10)
 - 4 new scored clips for Vivix W1 (round anim1-2026-10)
 - 4 new scored clips for Wan 3.0 (round anim1-2026-10)
-
-## 2026-10-21
-
-### Prices
-
-**No longer listed:**
-- Luma Dream Machine on Replicate: 4 variants
-
-### Leaderboard
-
-- **New model: Wan 3.0** enters at #9 with 4.75/5. [Clips and scores](https://sloptv.co/model/wan-3-0)
-- Grok Video: down to #10 (4.72)
-- Google Veo 3.1: down to #11 (4.63)
-- Runway Gen-4.5: down to #12 (4.57)
-- PixVerse v5.5: down to #13 (4.52)
-- Kling 3.0: down to #14 (4.47)
-- MiniMax Hailuo 02: down to #15 (3.90)
-
-### Benchmark clips
-
-- 40 new scored clips for Wan 3.0 (round v1-2026-10)

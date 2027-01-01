@@ -5,16 +5,31 @@ Every model runs the same 40 fixed prompts across 10 categories (hands, faces, l
 camera moves and more), every clip is scored, and published prices are tracked twice a day across 29 platforms and APIs.
 
 - **16 models** benchmarked, **698 scored clips**
-- **16,775 prices** for 15 models, last read 2026-12-31
+- **16,824 prices** for 15 models, last read 2027-01-01
 - Updated automatically every day. The git history of `data/prices.csv` is a day-by-day record of AI video prices:
   each commit's diff shows exactly which prices moved. All prices in a commit were read on the date in its message.
 
-## Latest changes (2026-12-30)
+## Latest changes (2027-01-01)
 
 #### Prices
 
-**No longer listed:**
-- Grok Video on fal.ai: 4 variants
+- **Higgsfield is now the cheapest place to run Wan 3.0** at 480p, 720p and 1080p, after Higgsfield API raised its price. [Compare](https://genativity.com/radar/wan-3-0)
+
+46 price changes (0 down, 46 up). Best plan, per second of video; when a change covers several variants, the cheapest one is shown:
+
+| Model | Platform | Variant | Before | Now | Change |
+|---|---|---|---:|---:|---:|
+| [Grok Video](https://genativity.com/radar/grok-video) | Higgsfield API | 3 variants (480p, 720p and 1080p) | $0.056/s | $0.08/s | +42.9% (promo ended) |
+| [Wan 3.0](https://genativity.com/radar/wan-3-0) | Higgsfield API | 6 variants (720p and 1080p) | $0.0525/s | $0.075/s | +42.9% (promo ended) |
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | 3 variants (4k) | $0.624/s | $0.891/s | +42.9% (promo ended) |
+| [Seedance 2.5](https://genativity.com/radar/seedance-2-5) | Higgsfield API | 12 variants (4k, 480p, 720p and 1080p) | $0.0824/s | $0.118/s | +42.8% (promo ended) |
+| [Kling 3.0](https://genativity.com/radar/kling-3-0) | Higgsfield API | 4 variants (i2v, t2v, 4k, i2v and 4k, t2v) | $0.05/s | $0.0714/s | +42.8% (promo ended) |
+| [Seedance 2.0](https://genativity.com/radar/seedance-2-0) | Higgsfield API | 9 variants (480p, 720p and 1080p) | $0.0563/s | $0.0804/s | +42.8% (promo ended) |
+| [Kling 3.0](https://genativity.com/radar/kling-3-0) | Higgsfield API | 2 variants (pro, i2v and pro, t2v) | $0.0674/s | $0.0962/s | +42.7% (promo ended) |
+| [Kling 3.0 Turbo](https://genativity.com/radar/kling-3-0-turbo) | Higgsfield API | 4 variants (720p and 1080p) | $0.0588/s | $0.0839/s | +42.7% (promo ended) |
+| [Wan 3.0](https://genativity.com/radar/wan-3-0) | Higgsfield API | 3 variants (480p) | $0.0263/s | $0.0375/s | +42.6% (promo ended) |
+
+[Full list of changes](CHANGELOG.md)
 
 [All changes, day by day](CHANGELOG.md)
 
@@ -49,7 +64,7 @@ Full table with sub-scores and per-category scores: [`data/leaderboard.csv`](dat
 |---|---:|---|
 | [`data/leaderboard.csv`](data/leaderboard.csv) | 16 | One row per model: overall score, 95% confidence interval, sub-scores and the score in each test category. |
 | [`data/scores.csv`](data/scores.csv) | 698 | One row per scored clip: model, prompt, category, round and every judge score, with a link to the clip. |
-| [`data/prices.csv`](data/prices.csv) | 16,775 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
+| [`data/prices.csv`](data/prices.csv) | 16,824 | Current published prices on every platform and API we track, normalised to USD per clip and per second. |
 
 All files are UTF-8 CSV with a header row. [`datapackage.json`](datapackage.json) describes them in the [Frictionless Data](https://frictionlessdata.io/) format.
 
